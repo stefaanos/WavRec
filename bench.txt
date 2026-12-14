@@ -1,0 +1,8 @@
+plugin /tmp/wavrec-arm32.so: effect, 16 params, open 2.7 ms; block 128 @ 44100 Hz = 2902 us budget
+stage               mean%     p99%     max%  threads%    peak
+idle                  0.1      0.1      0.4       0.0    0.25
+audio in              0.1      0.1      0.5       0.0    0.25
+q-link sweep          0.1      0.1      1.0       0.0    0.25
+release tail          0.1      0.1      0.5       0.0    0.25
+worst p99 0.1%, worst block 1.0%, background threads up to 0.0% of a core -> PASS
+{"plugin":"/tmp/wavrec-arm32.so","instrument":0,"open_ms":2.7,"p99_pct":0.1,"max_pct":1.0,"threads_pct":0.0,"verdict":"PASS"}
