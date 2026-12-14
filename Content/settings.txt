@@ -1,0 +1,2 @@
+# Optional settings for WavRec
+# prefix=MyBand      (file name prefix used when Name = Custom)

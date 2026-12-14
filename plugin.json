@@ -1,0 +1,42 @@
+{
+  "name": "WavRec",
+  "manufacturer": "Stefaan Adriansens",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "SkQT",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "WavRec",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Record"
+    },
+    {
+      "parameter": 0,
+      "label": "RecGain"
+    },
+    {
+      "parameter": 2,
+      "label": "Time"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Format"
+    },
+    {
+      "parameter": 4,
+      "label": "Name"
+    }
+  ],
+  "file32": "VST/wavrec-arm32.so",
+  "file64": "VST/wavrec-arm64.so",
+  "description": "WavRec: records the audio reaching it (put it last in the insert chain) to a stereo 44.1 kHz WAV file in the Recordings folder of the drive it is installed on, 16-bit or 32-bit float.",
+  "author": "Stefaan Adriansens",
+  "url": "",
+  "license": "MIT"
+}
