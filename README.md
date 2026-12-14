@@ -58,7 +58,7 @@ You need the [MPC Plugin Builder SDK](https://github.com/inmusic-software/mpc-pl
 
 ```
 git clone https://github.com/inmusic-software/mpc-plugin-builder-sdk
-git clone <this repository> mpc-plugin-builder-sdk/plugins/WavRec
+git clone [<this repository>](https://github.com/stefaanos/WavRec) mpc-plugin-builder-sdk/plugins/WavRec
 cd mpc-plugin-builder-sdk
 python tools/build.py plugins/WavRec       # builds arm32 + arm64, checks the plugin
 python tools/package.py plugins/WavRec     # makes the zip in plugins/WavRec/dist
