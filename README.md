@@ -1,5 +1,7 @@
 # WavRec: record your MPC jams without an external recorder
 
+[![MPC Plugins](https://mpcplugins.github.io/badge/wavrec.svg)](https://thediskking.com/plugins/wavrec/)
+
 WavRec is an **insert effect for Akai MPC standalone hardware**. Put it last in a track's insert chain (or on
 the master) and it records everything that reaches it, including the sound of the effects above it, to a WAV
 file on the MPC's drive. The audio passes through untouched, so you can jam and record at the same time with
